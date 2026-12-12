@@ -1,0 +1,11 @@
+# Bỏ qua toàn bộ thư mục build và file tạm của ESP-IDF / Clangd
+**/build/
+**/.clangd/
+**/.cache/
+**/sdkconfig.old
+.vscode/
+
+# Không đẩy các file ghi chú, mẫu Word và thư mục ảnh thô của Overleaf
+link.txt
+*.docx
+images/
